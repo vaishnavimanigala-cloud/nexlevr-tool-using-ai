@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Laptop",
+    "price": 65000,
+    "currency": "INR"
+  },
+  {
+    "name": "Smartphone",
+    "price": 25000,
+    "currency": "INR"
+  },
+  {
+    "name": "Headphones",
+    "price": 3000,
+    "currency": "INR"
+  },
+  {
+    "name": "Keyboard",
+    "price": 1500,
+    "currency": "INR"
+  },
+  {
+    "name": "Mouse",
+    "price": 800,
+    "currency": "INR"
+  }
+]
